@@ -195362,5 +195362,44 @@
     "sixth": "22, 59, 90",
     "seventh": "76",
     "eighth": "99"
+  },
+  {
+    "date": "2026-11-29",
+    "station": "Khánh Hòa",
+    "special": "87",
+    "first": "73",
+    "second": "80",
+    "third": "52, 87",
+    "fourth": "90, 67, 94, 05, 00, 35, 41",
+    "fifth": "70",
+    "sixth": "83, 63, 57",
+    "seventh": "88",
+    "eighth": "48"
+  },
+  {
+    "date": "2026-11-29",
+    "station": "Kon Tum",
+    "special": "17",
+    "first": "54",
+    "second": "22",
+    "third": "83, 49",
+    "fourth": "35, 84, 06, 00, 20, 69, 59",
+    "fifth": "46",
+    "sixth": "66, 17, 20",
+    "seventh": "52",
+    "eighth": "60"
+  },
+  {
+    "date": "2026-11-29",
+    "station": "Thừa Thiên Huế",
+    "special": "49",
+    "first": "18",
+    "second": "85",
+    "third": "62, 57",
+    "fourth": "35, 38, 93, 51, 44, 74, 40",
+    "fifth": "83",
+    "sixth": "57, 69, 64",
+    "seventh": "75",
+    "eighth": "88"
   }
 ]
