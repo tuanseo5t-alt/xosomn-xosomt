@@ -276430,5 +276430,44 @@
     "sixth": "43, 08, 47",
     "seventh": "30",
     "eighth": "71"
+  },
+  {
+    "date": "2026-12-04",
+    "station": "Bình Dương",
+    "special": "43",
+    "first": "51",
+    "second": "63",
+    "third": "37, 55",
+    "fourth": "40, 17, 99, 01, 57, 13, 50",
+    "fifth": "46",
+    "sixth": "21, 53, 96",
+    "seventh": "67",
+    "eighth": "26"
+  },
+  {
+    "date": "2026-12-04",
+    "station": "Trà Vinh",
+    "special": "36",
+    "first": "07",
+    "second": "01",
+    "third": "51, 36",
+    "fourth": "89, 93, 20, 12, 92, 33, 51",
+    "fifth": "98",
+    "sixth": "23, 12, 16",
+    "seventh": "45",
+    "eighth": "88"
+  },
+  {
+    "date": "2026-12-04",
+    "station": "Vĩnh Long",
+    "special": "57",
+    "first": "99",
+    "second": "65",
+    "third": "88, 21",
+    "fourth": "01, 37, 61, 68, 12, 09, 31",
+    "fifth": "25",
+    "sixth": "36, 25, 05",
+    "seventh": "14",
+    "eighth": "16"
   }
 ]
