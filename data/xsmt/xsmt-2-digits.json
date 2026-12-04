@@ -195440,5 +195440,31 @@
     "sixth": "11, 83, 48",
     "seventh": "69",
     "eighth": "00"
+  },
+  {
+    "date": "2026-12-04",
+    "station": "Gia Lai",
+    "special": "53",
+    "first": "99",
+    "second": "27",
+    "third": "90, 04",
+    "fourth": "91, 44, 71, 93, 60, 61, 93",
+    "fifth": "79",
+    "sixth": "62, 83, 65",
+    "seventh": "56",
+    "eighth": "32"
+  },
+  {
+    "date": "2026-12-04",
+    "station": "Ninh Thuận",
+    "special": "40",
+    "first": "80",
+    "second": "37",
+    "third": "72, 19",
+    "fourth": "62, 07, 99, 60, 06, 94, 96",
+    "fifth": "57",
+    "sixth": "73, 87, 53",
+    "seventh": "72",
+    "eighth": "48"
   }
 ]
