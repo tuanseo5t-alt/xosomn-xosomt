@@ -195466,5 +195466,44 @@
     "sixth": "73, 87, 53",
     "seventh": "72",
     "eighth": "48"
+  },
+  {
+    "date": "2026-12-05",
+    "station": "Quảng Ngãi",
+    "special": "42",
+    "first": "69",
+    "second": "23",
+    "third": "26, 42",
+    "fourth": "30, 08, 87, 33, 08, 13, 76",
+    "fifth": "13",
+    "sixth": "74, 78, 19",
+    "seventh": "98",
+    "eighth": "36"
+  },
+  {
+    "date": "2026-12-05",
+    "station": "Đà Nẵng",
+    "special": "51",
+    "first": "85",
+    "second": "42",
+    "third": "46, 58",
+    "fourth": "22, 66, 47, 46, 43, 20, 04",
+    "fifth": "14",
+    "sixth": "75, 70, 37",
+    "seventh": "33",
+    "eighth": "70"
+  },
+  {
+    "date": "2026-12-05",
+    "station": "Đắk Nông",
+    "special": "81",
+    "first": "48",
+    "second": "80",
+    "third": "02, 37",
+    "fourth": "93, 81, 69, 89, 64, 14, 68",
+    "fifth": "36",
+    "sixth": "91, 46, 63",
+    "seventh": "34",
+    "eighth": "34"
   }
 ]
