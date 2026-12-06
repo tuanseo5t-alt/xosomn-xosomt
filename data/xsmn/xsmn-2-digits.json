@@ -276521,5 +276521,44 @@
     "sixth": "26, 97, 78",
     "seventh": "13",
     "eighth": "25"
+  },
+  {
+    "date": "2026-12-06",
+    "station": "Kiên Giang",
+    "special": "75",
+    "first": "79",
+    "second": "64",
+    "third": "85, 22",
+    "fourth": "88, 90, 50, 53, 90, 44, 82",
+    "fifth": "21",
+    "sixth": "32, 88, 49",
+    "seventh": "89",
+    "eighth": "60"
+  },
+  {
+    "date": "2026-12-06",
+    "station": "Tiền Giang",
+    "special": "68",
+    "first": "95",
+    "second": "31",
+    "third": "27, 89",
+    "fourth": "90, 06, 02, 84, 92, 55, 26",
+    "fifth": "91",
+    "sixth": "81, 05, 97",
+    "seventh": "15",
+    "eighth": "18"
+  },
+  {
+    "date": "2026-12-06",
+    "station": "Đà Lạt",
+    "special": "84",
+    "first": "97",
+    "second": "09",
+    "third": "96, 48",
+    "fourth": "64, 91, 88, 54, 60, 97, 76",
+    "fifth": "09",
+    "sixth": "53, 65, 24",
+    "seventh": "07",
+    "eighth": "45"
   }
 ]
