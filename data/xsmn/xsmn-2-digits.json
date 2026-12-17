@@ -276677,5 +276677,44 @@
     "sixth": "58, 05, 86",
     "seventh": "98",
     "eighth": "65"
+  },
+  {
+    "date": "2026-12-17",
+    "station": "An Giang",
+    "special": "06",
+    "first": "44",
+    "second": "44",
+    "third": "57, 31",
+    "fourth": "51, 95, 58, 49, 81, 04, 17",
+    "fifth": "39",
+    "sixth": "70, 99, 72",
+    "seventh": "02",
+    "eighth": "45"
+  },
+  {
+    "date": "2026-12-17",
+    "station": "Bình Thuận",
+    "special": "49",
+    "first": "38",
+    "second": "47",
+    "third": "79, 40",
+    "fourth": "59, 82, 04, 87, 72, 36, 86",
+    "fifth": "12",
+    "sixth": "05, 61, 45",
+    "seventh": "57",
+    "eighth": "44"
+  },
+  {
+    "date": "2026-12-17",
+    "station": "Tây Ninh",
+    "special": "57",
+    "first": "44",
+    "second": "26",
+    "third": "30, 82",
+    "fourth": "65, 38, 67, 92, 98, 51, 50",
+    "fifth": "84",
+    "sixth": "40, 03, 45",
+    "seventh": "92",
+    "eighth": "02"
   }
 ]
