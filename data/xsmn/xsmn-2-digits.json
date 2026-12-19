@@ -276755,5 +276755,57 @@
     "sixth": "95, 30, 73",
     "seventh": "01",
     "eighth": "37"
+  },
+  {
+    "date": "2026-12-19",
+    "station": "Bình Phước",
+    "special": "83",
+    "first": "20",
+    "second": "37",
+    "third": "45, 98",
+    "fourth": "43, 79, 26, 83, 82, 49, 48",
+    "fifth": "04",
+    "sixth": "17, 16, 61",
+    "seventh": "97",
+    "eighth": "28"
+  },
+  {
+    "date": "2026-12-19",
+    "station": "Hậu Giang",
+    "special": "90",
+    "first": "85",
+    "second": "21",
+    "third": "58, 40",
+    "fourth": "12, 07, 06, 09, 02, 72, 71",
+    "fifth": "97",
+    "sixth": "23, 55, 21",
+    "seventh": "70",
+    "eighth": "47"
+  },
+  {
+    "date": "2026-12-19",
+    "station": "Hồ Chí Minh",
+    "special": "79",
+    "first": "03",
+    "second": "07",
+    "third": "17, 61",
+    "fourth": "43, 83, 29, 35, 37, 19, 98",
+    "fifth": "40",
+    "sixth": "50, 24, 69",
+    "seventh": "97",
+    "eighth": "84"
+  },
+  {
+    "date": "2026-12-19",
+    "station": "Long An",
+    "special": "36",
+    "first": "30",
+    "second": "36",
+    "third": "46, 36",
+    "fourth": "26, 94, 62, 53, 14, 84, 44",
+    "fifth": "63",
+    "sixth": "09, 22, 41",
+    "seventh": "77",
+    "eighth": "03"
   }
 ]
