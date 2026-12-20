@@ -276807,5 +276807,44 @@
     "sixth": "09, 22, 41",
     "seventh": "77",
     "eighth": "03"
+  },
+  {
+    "date": "2026-12-20",
+    "station": "Kiên Giang",
+    "special": "35",
+    "first": "10",
+    "second": "43",
+    "third": "53, 78",
+    "fourth": "37, 55, 57, 68, 02, 58, 22",
+    "fifth": "15",
+    "sixth": "19, 80, 63",
+    "seventh": "74",
+    "eighth": "80"
+  },
+  {
+    "date": "2026-12-20",
+    "station": "Tiền Giang",
+    "special": "11",
+    "first": "23",
+    "second": "48",
+    "third": "53, 27",
+    "fourth": "05, 84, 45, 89, 16, 45, 38",
+    "fifth": "95",
+    "sixth": "67, 74, 17",
+    "seventh": "82",
+    "eighth": "72"
+  },
+  {
+    "date": "2026-12-20",
+    "station": "Đà Lạt",
+    "special": "94",
+    "first": "29",
+    "second": "22",
+    "third": "52, 73",
+    "fourth": "85, 93, 76, 11, 79, 05, 44",
+    "fifth": "59",
+    "sixth": "40, 93, 95",
+    "seventh": "13",
+    "eighth": "66"
   }
 ]
