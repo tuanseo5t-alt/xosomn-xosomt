@@ -195791,5 +195791,31 @@
     "sixth": "33, 52, 75",
     "seventh": "43",
     "eighth": "34"
+  },
+  {
+    "date": "2026-12-22",
+    "station": "Quảng Nam",
+    "special": "68",
+    "first": "14",
+    "second": "47",
+    "third": "88, 19",
+    "fourth": "37, 28, 06, 89, 48, 96, 29",
+    "fifth": "54",
+    "sixth": "99, 20, 08",
+    "seventh": "38",
+    "eighth": "56"
+  },
+  {
+    "date": "2026-12-22",
+    "station": "Đắk Lắk",
+    "special": "44",
+    "first": "53",
+    "second": "30",
+    "third": "46, 67",
+    "fourth": "07, 26, 29, 27, 69, 28, 37",
+    "fifth": "25",
+    "sixth": "80, 43, 16",
+    "seventh": "06",
+    "eighth": "55"
   }
 ]
