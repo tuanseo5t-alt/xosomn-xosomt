@@ -277132,5 +277132,44 @@
     "sixth": "13, 87, 62",
     "seventh": "89",
     "eighth": "40"
+  },
+  {
+    "date": "2026-12-28",
+    "station": "Cà Mau",
+    "special": "51",
+    "first": "68",
+    "second": "89",
+    "third": "35, 91",
+    "fourth": "32, 29, 95, 23, 69, 89, 22",
+    "fifth": "72",
+    "sixth": "88, 42, 14",
+    "seventh": "94",
+    "eighth": "16"
+  },
+  {
+    "date": "2026-12-28",
+    "station": "Hồ Chí Minh",
+    "special": "83",
+    "first": "11",
+    "second": "98",
+    "third": "31, 25",
+    "fourth": "19, 97, 81, 45, 84, 71, 54",
+    "fifth": "83",
+    "sixth": "71, 81, 48",
+    "seventh": "80",
+    "eighth": "59"
+  },
+  {
+    "date": "2026-12-28",
+    "station": "Đồng Tháp",
+    "special": "70",
+    "first": "78",
+    "second": "37",
+    "third": "87, 78",
+    "fourth": "97, 72, 79, 52, 69, 58, 46",
+    "fifth": "05",
+    "sixth": "86, 11, 26",
+    "seventh": "80",
+    "eighth": "05"
   }
 ]
