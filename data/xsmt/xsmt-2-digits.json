@@ -195986,5 +195986,31 @@
     "sixth": "11, 96, 52",
     "seventh": "49",
     "eighth": "66"
+  },
+  {
+    "date": "2026-12-28",
+    "station": "Phú Yên",
+    "special": "97",
+    "first": "19",
+    "second": "27",
+    "third": "45, 95",
+    "fourth": "05, 37, 97, 87, 03, 56, 38",
+    "fifth": "33",
+    "sixth": "92, 70, 89",
+    "seventh": "89",
+    "eighth": "29"
+  },
+  {
+    "date": "2026-12-28",
+    "station": "Thừa Thiên Huế",
+    "special": "26",
+    "first": "25",
+    "second": "92",
+    "third": "96, 00",
+    "fourth": "61, 28, 15, 45, 72, 04, 22",
+    "fifth": "54",
+    "sixth": "07, 07, 67",
+    "seventh": "64",
+    "eighth": "18"
   }
 ]
