@@ -277171,5 +277171,44 @@
     "sixth": "86, 11, 26",
     "seventh": "80",
     "eighth": "05"
+  },
+  {
+    "date": "2026-12-29",
+    "station": "Bạc Liêu",
+    "special": "57",
+    "first": "20",
+    "second": "52",
+    "third": "01, 89",
+    "fourth": "35, 82, 57, 04, 06, 43, 91",
+    "fifth": "58",
+    "sixth": "18, 67, 57",
+    "seventh": "92",
+    "eighth": "43"
+  },
+  {
+    "date": "2026-12-29",
+    "station": "Bến Tre",
+    "special": "42",
+    "first": "01",
+    "second": "24",
+    "third": "21, 50",
+    "fourth": "13, 72, 69, 31, 98, 98, 47",
+    "fifth": "81",
+    "sixth": "67, 67, 51",
+    "seventh": "54",
+    "eighth": "94"
+  },
+  {
+    "date": "2026-12-29",
+    "station": "Vũng Tàu",
+    "special": "18",
+    "first": "38",
+    "second": "58",
+    "third": "19, 88",
+    "fourth": "35, 94, 52, 38, 01, 63, 75",
+    "fifth": "28",
+    "sixth": "97, 35, 66",
+    "seventh": "59",
+    "eighth": "55"
   }
 ]
