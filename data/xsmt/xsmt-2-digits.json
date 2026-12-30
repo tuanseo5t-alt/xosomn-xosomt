@@ -196038,5 +196038,31 @@
     "sixth": "77, 43, 29",
     "seventh": "99",
     "eighth": "99"
+  },
+  {
+    "date": "2026-12-30",
+    "station": "Khánh Hòa",
+    "special": "91",
+    "first": "31",
+    "second": "45",
+    "third": "57, 03",
+    "fourth": "71, 01, 94, 61, 25, 89, 31",
+    "fifth": "04",
+    "sixth": "30, 95, 40",
+    "seventh": "87",
+    "eighth": "69"
+  },
+  {
+    "date": "2026-12-30",
+    "station": "Đà Nẵng",
+    "special": "90",
+    "first": "91",
+    "second": "78",
+    "third": "53, 37",
+    "fourth": "21, 01, 74, 85, 43, 08, 76",
+    "fifth": "96",
+    "sixth": "29, 36, 77",
+    "seventh": "91",
+    "eighth": "96"
   }
 ]
