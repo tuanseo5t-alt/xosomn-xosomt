@@ -277210,5 +277210,44 @@
     "sixth": "97, 35, 66",
     "seventh": "59",
     "eighth": "55"
+  },
+  {
+    "date": "2026-12-30",
+    "station": "Cần Thơ",
+    "special": "38",
+    "first": "86",
+    "second": "81",
+    "third": "86, 90",
+    "fourth": "28, 22, 45, 38, 58, 88, 75",
+    "fifth": "19",
+    "sixth": "41, 85, 91",
+    "seventh": "51",
+    "eighth": "82"
+  },
+  {
+    "date": "2026-12-30",
+    "station": "Sóc Trăng",
+    "special": "30",
+    "first": "17",
+    "second": "02",
+    "third": "09, 34",
+    "fourth": "98, 91, 54, 62, 02, 42, 24",
+    "fifth": "33",
+    "sixth": "46, 93, 23",
+    "seventh": "83",
+    "eighth": "56"
+  },
+  {
+    "date": "2026-12-30",
+    "station": "Đồng Nai",
+    "special": "97",
+    "first": "50",
+    "second": "24",
+    "third": "07, 17",
+    "fourth": "33, 56, 72, 59, 01, 81, 29",
+    "fifth": "42",
+    "sixth": "80, 04, 34",
+    "seventh": "57",
+    "eighth": "21"
   }
 ]
