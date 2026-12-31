@@ -196064,5 +196064,44 @@
     "sixth": "29, 36, 77",
     "seventh": "91",
     "eighth": "96"
+  },
+  {
+    "date": "2026-12-31",
+    "station": "Bình Định",
+    "special": "44",
+    "first": "36",
+    "second": "51",
+    "third": "58, 11",
+    "fourth": "90, 50, 94, 49, 27, 17, 16",
+    "fifth": "18",
+    "sixth": "04, 16, 96",
+    "seventh": "02",
+    "eighth": "78"
+  },
+  {
+    "date": "2026-12-31",
+    "station": "Quảng Bình",
+    "special": "04",
+    "first": "28",
+    "second": "05",
+    "third": "79, 09",
+    "fourth": "81, 84, 31, 38, 22, 20, 26",
+    "fifth": "39",
+    "sixth": "00, 09, 45",
+    "seventh": "61",
+    "eighth": "28"
+  },
+  {
+    "date": "2026-12-31",
+    "station": "Quảng Trị",
+    "special": "65",
+    "first": "23",
+    "second": "82",
+    "third": "17, 05",
+    "fourth": "09, 91, 42, 05, 85, 81, 62",
+    "fifth": "68",
+    "sixth": "96, 75, 05",
+    "seventh": "13",
+    "eighth": "27"
   }
 ]
